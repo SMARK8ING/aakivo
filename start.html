@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prices and quote | Aakivo</title>
+<meta name="description" content="Real starting prices for 3D real estate projects: plot projects from ₹1,00,000, apartment projects from ₹1,50,000, independent homes from ₹50,000. Sales office on request.">
+<link rel="canonical" href="https://aakivo.co/start.html">
+<meta property="og:title" content="3D walkthrough prices | Aakivo">
+<meta property="og:image" content="https://aakivo.co/media/tower-day.jpg">
+<meta name="theme-color" content="#16181B">
+<meta name="claude:search" content="Prices and request-a-quote page for Aakivo, a real estate 3D studio. Lists starting prices in rupees and dollars for plot projects, apartment projects, independent homes, interiors for architects, VR setup, and what is quoted on request (sales-office build, land, films), then what is included, what changes the price, pricing questions developers ask, and a project enquiry form that prepares a message to send. Warm white and graphite layout with a film header.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.top{position:relative;min-height:min(60svh,560px);display:flex;align-items:flex-end;color:#fff;background:#0d1117;overflow:hidden}
+.top video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.top .shade{background:linear-gradient(180deg,rgba(8,10,14,.5) 0%,rgba(8,10,14,.25) 40%,rgba(8,10,14,.8) 100%)}
+.top .in{position:relative;padding:0 max(5vw,16px) clamp(32px,5vw,64px);max-width:1240px;margin:0 auto;width:100%;display:grid;gap:16px}
+.top p{max-width:54ch;font-size:18px;color:rgba(255,255,255,.88)}
+.plist{display:grid;border-top:1px solid var(--line)}
+.pi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto;gap:8px 40px;padding:26px 0;border-bottom:1px solid var(--line);align-items:center}
+.pi h3{font-size:22px}
+.pi b{display:block;margin-top:8px;font-size:clamp(24px,2.4vw,30px);font-weight:500;letter-spacing:-.02em;line-height:1.1}
+.pi b i{font-style:normal;font-size:15px;font-weight:400;color:var(--mute);letter-spacing:0;margin-left:6px}
+.also{margin-top:22px;color:var(--mute)}
+.pi p{color:var(--mute)}
+.pi a{white-space:nowrap}
+@media(max-width:760px){.pi{grid-template-columns:minmax(0,1fr)}.pi a{justify-self:start}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:32px;margin-top:clamp(40px,6vw,72px)}
+.facts h3{font-size:19px;margin-bottom:8px}
+.facts p,.facts li{color:var(--mute)}
+.facts ul{margin:0;padding-left:18px}
+.faq details{border-top:1px solid var(--deepline);padding:14px 0}
+.faq details:last-child{border-bottom:1px solid var(--deepline)}
+.faq summary{cursor:pointer;font-size:19px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;color:var(--deepmute)}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin-top:8px;max-width:70ch;color:var(--deepmute)}
+form{display:grid;gap:22px}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}
+legend{font-weight:500;margin-bottom:10px;font-size:17px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0}
+.opts span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);cursor:pointer;background:var(--card)}
+.opts input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.opts input:focus-visible+span{outline:2px solid var(--av);outline-offset:3px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.f{display:grid;gap:6px;font-size:15px;color:var(--mute)}
+.f input,.f textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+.f textarea{min-height:110px;resize:vertical}
+.ready{display:none;padding:22px;border-radius:14px;background:var(--card);border:1px solid var(--line);gap:12px}
+.ready.on{display:grid}
+.ready pre{white-space:pre-wrap;margin:0;font:15px/1.55 "Instrument Sans",system-ui,sans-serif;color:var(--ink);background:var(--soft);padding:14px;border-radius:10px}
+.contact{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+@media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}}
+.side{display:grid;gap:18px;align-content:start}
+.side img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.side p{color:var(--mute)}
+</style>
+</head>
+<body>
+
+<header class="nav solid">
+  <a class="logo" href="index.html" aria-label="Aakivo home"><svg viewBox="0 2 190 44" aria-hidden="true"><use href="#lockup"/></svg></a>
+  <nav class="links">
+    <a href="index.html#services">What we do</a>
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#inventory">Live inventory</a>
+    <a href="#prices">Prices</a>
+  </nav>
+  <a class="btn" href="#contact">Request a quote</a>
+</header>
+
+<section class="top">
+  <video src="media/plots.mp4" poster="media/plots.jpg" autoplay muted loop playsinline></video>
+  <div class="shade"></div>
+  <div class="in">
+    <h1>What 3D projects cost, with real prices.</h1>
+    <p>Plot projects start from ₹1,00,000 ($1,000), apartment projects from ₹1,50,000 ($1,500) and independent homes from ₹50,000 ($500). The web link and lead capture are included in each one. The sales-office version and land are quoted on request.</p>
+    <div class="row"><a class="btn big light" href="https://wa.me/917090173357?text=Hi%20Aakivo%2C%20please%20send%20a%20quote%20for%20my%20project." target="_blank" rel="noopener">Get a quote on WhatsApp</a><a class="btn ghost big" href="index.html#projects">See our projects</a></div>
+  </div>
+</section>
+
+<section class="band" id="prices">
+  <div class="wrap">
+    <div class="plist" id="plist"></div>
+    <p class="also">Also available: photoreal films and stills. Ask for a quote.</p>
+    <div class="facts">
+      <div><h3>Included in every package</h3><p>A web link that opens on any phone or laptop, with nothing to install. Lead capture: the enquiry form inside the 3D and the route to your sales team on WhatsApp, by email or in your CRM. A review with you at each stage, before any buyer sees the project.</p></div>
+      <div><h3>What changes the price</h3><ul><li>The size of the site and the number of plots, towers or unit types</li><li>How much of the land and the surroundings we show</li><li>Custom furniture and joinery, and how many finish options buyers can switch</li><li>Plot or flat availability linked to your inventory</li><li>The sales-office version or a VR setup</li></ul></div>
+      <div><h3>What we need from you</h3><p>The approved layout or architectural drawings, the plot schedule or unit plans, any survey or contour data, and material references. Tell us who will see the project and where: on the web, in your sales office or in VR. If you only have PDFs, start with those.</p></div>
+      <div><h3>How long it takes</h3><p>We agree the timeline after we review your drawings, because it depends on the scope. Tell us your launch date when you send the brief, and we tell you if we can meet it.</p></div>
+      <div><h3>Priced per project, not per minute</h3><p>Many studios price a still render per view and a walkthrough video per minute. A video follows one fixed path. Our 3D is one model that buyers explore themselves, on a phone, on a sales-office screen or in VR. So we price the project, not the minutes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band ink faq">
+  <div class="wrap">
+    <h2 style="margin-bottom:32px">Questions developers ask</h2>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2 style="margin-bottom:28px">Request a quote.</h2>
+      <form id="f" novalidate>
+        <fieldset><legend>Your project</legend><div class="opts" id="o1"></div></fieldset>
+        <fieldset><legend>Where should buyers see it?</legend><div class="opts" id="o2"></div></fieldset>
+        <div class="two">
+          <label class="f">Your name<input id="nm" autocomplete="name" required></label>
+          <label class="f">Company<input id="co" autocomplete="organization"></label>
+          <label class="f">Project city<input id="ct"></label>
+          <label class="f">Phone or WhatsApp<input id="ph" type="tel" autocomplete="tel"></label>
+        </div>
+        <label class="f">About the project<textarea id="ms" placeholder="Towers, plots or units, launch date, anything else"></textarea></label>
+        <button class="btn big" type="submit" style="justify-self:start">Prepare my request</button>
+        <div class="ready" id="ready" aria-live="polite">
+          <b>Your request is ready. Send it on WhatsApp or by email.</b>
+          <pre id="out"></pre>
+          <div class="row"><a class="btn" id="wa" href="https://wa.me/917090173357" target="_blank" rel="noopener">Send on WhatsApp</a><a class="btn line" id="ml" href="mailto:hello@aakivo.co">Open email</a><button class="btn line" type="button" id="cp">Copy request</button></div>
+          <small id="cpok" style="color:var(--mute)"></small>
+        </div>
+      </form>
+    </div>
+    <div class="side">
+      <img src="media/sales.jpg" alt="A sales gallery with a colour-coded tower on an LED wall and a scale model" loading="lazy">
+      <p>Send your layout or drawings. Tell us the project type, the place and where buyers will see it. We reply with a quote for that scope.</p>
+      <p><b style="color:var(--ink)">WhatsApp <a href="https://wa.me/917090173357" target="_blank" rel="noopener">+91 70901 73357</a></b><br><a href="mailto:hello@aakivo.co">hello@aakivo.co</a><br>aakivo.co</p>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <svg viewBox="0 2 190 44" aria-hidden="true"><use href="#lockup"/></svg>
+  <span>3D plots, towers, homes, interiors, land, live inventory and sales offices for real estate.</span>
+  <span><a href="mailto:hello@aakivo.co">hello@aakivo.co</a> · <a href="https://wa.me/917090173357" target="_blank" rel="noopener">+91 70901 73357</a></span>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="lockup" viewBox="0 2 190 44"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M8 42 L24 6 L40 42" stroke-width="3.2"/><path d="M15.1 26 H32.9 M12.4 32 H35.6 M9.8 38 H38.2" stroke-width="1.6"/></g><rect x="24.6" y="27.6" width="6.4" height="3" rx=".6" fill="var(--av)"/><g transform="translate(60,6) scale(.8)"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="30" r="12"/><path d="M24 18 V42"/><circle cx="48" cy="30" r="12"/><path d="M60 18 V42"/><path d="M72 6 V42 M86 18 L73.2 31 M77.6 27 L87 42"/><path d="M97 18 V42"/><path d="M106 18 L116.5 42 L127 18"/><circle cx="146" cy="30" r="12"/></g><circle cx="97" cy="9.5" r="2.4" fill="var(--av)"/></g></symbol>
+</svg>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const ITEMS = [
+  ['Plot projects', '₹1,00,000', '$1,000', 'Up to about 100 plots on real terrain, with the roads, parks, gate and amenities. Buyers tap a plot to see its size, facing, price and whether it is sold, and send an enquiry that names it. Resorts and estates start from ₹2,00,000 ($2,000).', 'Plot project'],
+  ['Apartment projects', '₹1,50,000', '$1,500', 'The tower on its real land, with its amenities and one furnished flat. Buyers pick a tower, a floor and a flat, walk inside it and change the floors, tiles and colours. Each additional flat type starts from ₹35,000 ($350).', 'Apartment project'],
+  ['Independent homes', '₹50,000', '$500', 'One house or villa that buyers walk around outside and walk through inside. The enquiry goes from inside the house to your sales team.', 'Independent home'],
+  ['Interiors for architects and designers', '₹50,000', '$500', 'Send your model. We turn one flat or room set into a link your client opens on a phone. Your client walks it and switches the floors, tiles and colours.', 'Interiors (architect or designer)'],
+  ['Detailed 3D for your sales office', '', '', 'The same project in photoreal, on a powerful PC on a big screen. We quote it for each project, because it depends on the size of the site and the number of flats or houses.', 'Sales-office build'],
+  ['VR setup', '₹25,000', '$250', 'Added to any package, for Meta Quest, Apple Vision Pro or another common headset. Buyers stand inside a flat or on a plot at true scale, in your sales office or at a site event. We test it on the exact headset you use.', 'Something else'],
+  ['Land', '', '', 'A piece of land on the real map, with its boundary, road access and what is nearby. We quote each land project on its area and on what we show.', 'Land']
+];
+$('#plist').innerHTML = ITEMS.map(([t, inr, usd, d, opt]) => `<div class="pi"><div><h3>${t}</h3><b>${inr ? `From ${inr} <i>${usd}</i>` : 'Ask for a quote'}</b></div><p>${d}</p><a class="btn" href="#contact" data-t="${opt}">Request a quote</a></div>`).join('');
+
+const FAQ = [
+  ['How much does a 3D walkthrough cost in India?', 'At Aakivo, a plot project of up to about 100 plots starts from ₹1,00,000 ($1,000). An apartment project starts from ₹1,50,000 ($1,500), an independent home from ₹50,000 ($500) and resorts and estates from ₹2,00,000 ($2,000). The web link and lead capture are included. The sales-office version and land are quoted on request.'],
+  ['Why is there no price per minute?', 'A walkthrough video is priced per minute because it follows one fixed path. Our 3D is a model that buyers explore themselves, so there are no minutes to count. The price depends on what the model shows: the site, the plots or towers, the flats inside and the devices it runs on.'],
+  ['What is included in the starting price?', 'The 3D of the package you choose, a web link that opens on any phone or laptop, and lead capture. Lead capture means the enquiry form inside the 3D and the route to your sales team on WhatsApp, by email or in your CRM. Each stage is reviewed with you before buyers see it.'],
+  ['How much is the sales-office version?', 'We quote the photoreal sales-office version for each project. It runs on a powerful PC on a big screen, and the price depends on the size of the site and the number of flats or houses. Send us your layout and we reply with a quote. A VR setup is priced separately.'],
+  ['What makes the final quote higher?', 'A larger site, more plots, towers or unit types, and more of the surroundings in detail. Custom furniture and joinery, more finish options, and plot or flat availability linked to your inventory also add to the quote. So do the sales-office version and a VR setup.'],
+  ['Is VR included in the price?', 'No. VR is an add-on that starts from ₹25,000 ($250), for Meta Quest, Apple Vision Pro or another common headset. Every package already opens as a web link on phones and laptops. We build and test the VR version on the exact headset you will use, for performance and comfort.'],
+  ['How can we keep the cost down?', 'Start with the part buyers ask about most. A plot project on its own starts from ₹1,00,000 ($1,000), and one house from ₹50,000 ($500). Share drawings that are final, so the 3D is built once. Add flat types, the sales-office version or VR later, on the same 3D model.'],
+  ['How does the sold and available colour coding work?', 'Every flat and plot carries a status: available, booked or sold. Your sales team changes it from a simple sheet and the colours update everywhere. We can also link it live to your inventory or CRM.'],
+  ['Why does the web link show less detail than the sales office?', 'The web version must run on any phone, including slow phones with weak connections, so it uses simpler 3D models and less detailed surfaces. The sales-office version runs on a powerful PC with a big screen or in a VR headset, which allows photoreal detail.'],
+  ['Do you work outside our city?', 'Yes. We do most of the work from your drawings and data, so your project can be anywhere in India or abroad.']
+];
+$('#faq').innerHTML = FAQ.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const P1 = ['Plot project', 'Apartment project', 'Independent home', 'Interiors (architect or designer)', 'Land', 'Sales-office build', 'Something else'];
+const opts = (el, name, arr) => $(el).innerHTML = arr.map((t, i) => `<label><input type="radio" name="${name}" value="${t}"${i === 0 ? ' checked' : ''}><span>${t}</span></label>`).join('');
+opts('#o1', 'pt', P1);
+opts('#o2', 'wh', ['On the web', 'In the sales office', 'VR', 'Help me decide']);
+$('#plist').addEventListener('click', e => {
+  const a = e.target.closest('a[data-t]'); if (!a) return;
+  const r = [...document.querySelectorAll('[name=pt]')].find(x => x.value === a.dataset.t); if (r) r.checked = true;
+});
+let pick = '';
+try { pick = sessionStorage.getItem('aakivo-pick') || ''; } catch (e) {}
+if (pick) $('#ms').value = `I would like to see ${pick}. `;
+
+$('#f').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => $(id).value.trim();
+  if (!v('#nm')) { $('#nm').focus(); $('#nm').style.borderColor = '#B4473A'; return; }
+  $('#nm').style.borderColor = '';
+  const txt = `Hi Aakivo,\n\nPlease send a quote.\nProject: ${document.querySelector('[name=pt]:checked').value}\nShow it: ${document.querySelector('[name=wh]:checked').value}\nCity: ${v('#ct') || '-'}\n\n${v('#ms')}\n\n${v('#nm')}${v('#co') ? ', ' + v('#co') : ''}\n${v('#ph')}`;
+  $('#out').textContent = txt;
+  $('#wa').href = 'https://wa.me/917090173357?text=' + encodeURIComponent(txt);
+  $('#ml').href = 'mailto:hello@aakivo.co?subject=' + encodeURIComponent('Quote request') + '&body=' + encodeURIComponent(txt);
+  $('#ready').classList.add('on');
+  $('#ready').scrollIntoView({behavior:'smooth', block:'nearest'});
+});
+$('#cp').addEventListener('click', () => navigator.clipboard.writeText($('#out').textContent).then(() => $('#cpok').textContent = 'Copied.', () => $('#cpok').textContent = 'Select the text above and copy it.'));
+}
+</script>
+</body>
+</html>

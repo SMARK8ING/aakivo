@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aakivo | 3D for real estate projects</title>
+<meta name="description" content="Aakivo builds real estate projects in 3D: plot layouts, apartment towers, independent homes and interiors on their real land, with live sold and available inventory. Plot projects from ₹1,00,000.">
+<link rel="canonical" href="https://aakivo.co/">
+<meta property="og:title" content="Aakivo | 3D for real estate projects">
+<meta property="og:description" content="Plots, towers, homes and land in 3D, on the real site. Buyers pick a home or a plot and walk inside.">
+<meta property="og:image" content="https://aakivo.co/media/tower-day.jpg">
+<meta property="og:url" content="https://aakivo.co/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#16181B">
+<meta name="claude:search" content="Aakivo is the website of a real estate 3D studio for developers: plot projects, apartment towers, independent homes, interiors, land, live sold and available inventory, sales-office screens and VR. Visitors scroll a residential tower from day into night, browse real projects (Harbour Crest in Mangalore, Smrithi Heights by Nidhi Land, Rumah by Vaibhav Habitats in Gokarna, Devanahalli Greens), turn a 33-storey tower and tap colour-coded homes and plots, look around a flat in 360 degrees, see starting prices in rupees and request a quote. Quiet premium design on warm white and graphite.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="index.html" aria-label="Aakivo home"><svg viewBox="0 2 190 44" aria-hidden="true"><use href="#lockup"/></svg></a>
+  <nav class="links">
+    <a href="#services">What we do</a>
+    <a href="#projects">Projects</a>
+    <a href="#inventory">Live inventory</a>
+    <a href="#look">360° view</a>
+    <a href="#prices">Prices</a>
+  </nav>
+  <a class="btn" href="start.html#contact">Request a quote</a>
+</header>
+
+<section class="scrolly" id="top">
+  <div class="pin">
+    <canvas id="seq" aria-label="A residential tower in Thane filmed from a drone as afternoon turns to night"></canvas>
+    <div class="shade"></div>
+    <div class="beat b1">
+      <h1>We build your project before it’s built.</h1>
+      <p>Towers, plots, interiors and sales offices in 3D, on the real land, for real estate developers.</p>
+      <div class="row"><a class="btn big light" href="start.html#contact">Request a quote</a><a class="btn ghost big" href="#services">See what we do</a></div>
+    </div>
+    <div class="beat b2"><h2>Every tower, on its real site, in every light.</h2></div>
+    <div class="beat b3"><h2>Every flat, live. Sold, held or open, on every screen.</h2><a class="btn big light" href="#inventory">Try the live inventory</a></div>
+    <div class="clock"><span id="clk">5:20 pm</span><i><b id="clkbar"></b></i></div>
+    <div class="cue" id="cue">Scroll to watch day turn to night</div>
+    <div class="load" id="load"></div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head2">
+      <h2>Plots, towers, homes and land. All of it in 3D.</h2>
+      <p>One 3D model of your project powers all of it, from the WhatsApp link to the big screen in your sales office.</p>
+    </div>
+    <div class="svc2">
+      <div class="svclist" role="tablist" id="svclist"></div>
+      <div class="svcview" id="svcview"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="projects">
+  <div class="wrap">
+    <div class="head2">
+      <h2>Projects on their real land.</h2>
+      <p>Each one opens on a phone from a link. Buyers turn the site, pick a home or a plot and walk inside. Pick a project to see what we built.</p>
+    </div>
+    <div class="chips" id="projTabs" role="tablist"></div>
+    <div class="proj" id="proj"></div>
+  </div>
+</section>
+
+<section class="band ink" id="location">
+  <div class="wrap">
+    <div class="head2">
+      <h2>Start from the map. Land on the tower.</h2>
+      <p>Buyers first ask where it is. We put your project on the real map with what is around it, then take them from the pin straight into the building.</p>
+    </div>
+    <div class="map" id="map">
+      <div class="maplayer" id="mapWide"><img src="media/map-wide.jpg" alt="Map of Ghodbunder Road, Thane"><span class="pinm" style="left:42.5%;top:60.1%"><b>Sample site</b></span></div>
+      <div class="maplayer" id="mapClose" hidden><img src="media/map-close.jpg" alt="Closer map of the streets around the site"><span class="pinm big" style="left:49.8%;top:50%"><b>Sample site</b></span></div>
+      <div class="mapui">
+        <div class="chips dark" id="mapZoom"><button aria-pressed="true" data-z="wide">Area</button><button aria-pressed="false" data-z="close">Streets</button></div>
+        <a class="btn light" href="#inventory">Enter the project</a>
+      </div>
+      <small class="attr">Map data © OpenStreetMap contributors · Sample site on Ghodbunder Road, Thane</small>
+    </div>
+  </div>
+</section>
+
+<section class="band ink" id="inventory">
+  <div class="wrap">
+    <div class="head2">
+      <h2>Which home is sold, which is open. On one screen.</h2>
+      <p>Your sales team changes a status in seconds and every screen updates: the website, the WhatsApp link and the LED wall in your sales office. Turn the tower, then tap a home or a plot.</p>
+    </div>
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tab-tower" aria-selected="true">Apartments</button>
+      <button role="tab" id="tab-plots" aria-selected="false">Plots</button>
+    </div>
+    <div class="inv">
+      <div class="stage">
+        <div id="towerView" class="tv">
+          <div class="turn" id="turn" tabindex="0" role="img" aria-label="Harbour Crest, a 33-storey tower in Mangalore, seen from the air. Drag or use the arrow keys to turn it.">
+            <canvas id="turnC" width="720" height="900"></canvas>
+            <div class="mark" id="mark"><b id="markT"></b></div>
+            <span class="turnhint" id="turnHint">Drag to turn the tower</span>
+            <span class="turnname">Harbour Crest · Mangalore</span>
+          </div>
+          <div class="railbox">
+            <p class="railhead">Floors <span>One box per home</span></p>
+            <ol class="rail" id="rail"></ol>
+          </div>
+        </div>
+        <div id="plotView" hidden>
+          <svg id="plots" viewBox="60 40 2300 1290" role="img" aria-label="Master plan of Rumah, Gokarna, with every plot colour coded by status"></svg>
+        </div>
+      </div>
+      <aside class="panel">
+        <div class="counts" id="counts"></div>
+        <div class="chips dark" id="filters"></div>
+        <div class="detail" id="detail"></div>
+        <p class="note" id="invNote"></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="look">
+  <div class="wrap">
+    <div class="head2">
+      <h2>Stand inside the flat. Look anywhere.</h2>
+      <p>A 360° view of the sample flat that opens on any phone. Drag to look around the living room, the kitchen and out to the balcony.</p>
+    </div>
+    <div class="pano" id="pano">
+      <canvas id="panoC" aria-label="360 degree view of a living room; drag to look around"></canvas>
+      <div class="panoui"><span>Drag to look around</span><button class="btn light" id="panoFs">Full screen</button></div>
+      <div class="load on" id="panoLoad">Loading 360° view</div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="films">
+  <div class="wrap">
+    <div class="head2">
+      <h2>Films that walk them from the gate to the balcony.</h2>
+      <p>Launch films, drone flyovers and walkthroughs from the same model, in the finishes you actually deliver.</p>
+    </div>
+    <div class="player">
+      <video id="film" src="media/living.mp4" poster="media/living.jpg" autoplay muted loop playsinline></video>
+      <div class="cap" id="filmCap">Sample flat · living room to balcony</div>
+    </div>
+    <div class="chips films" id="filmTabs"></div>
+  </div>
+</section>
+
+<section class="band" id="prices">
+  <div class="wrap">
+    <div class="head2">
+      <h2>Prices for your 3D project.</h2>
+      <p>The web link and buyer enquiries are included. The sales-office version and VR are quoted for your project.</p>
+    </div>
+    <div class="pricegrid">
+      <div class="price"><span>Plot project</span><b>From ₹1,00,000 <i>$1,000</i></b><p>Up to about 100 plots on the actual land.</p></div>
+      <div class="price"><span>Apartment project</span><b>From ₹1,50,000 <i>$1,500</i></b><p>Your tower on the actual land, with one furnished flat.</p></div>
+      <div class="price"><span>Independent home</span><b>From ₹50,000 <i>$500</i></b><p>One house or villa, outside and inside.</p></div>
+    </div>
+    <div class="row" style="margin-top:28px"><a class="btn" href="start.html#prices">See all prices</a><a class="btn line" href="start.html#contact">Request a quote</a></div>
+  </div>
+</section>
+
+<section class="band soft" id="delivery">
+  <div class="wrap">
+    <h2 style="margin-bottom:clamp(28px,4vw,48px)">Share it on phones. Show it in your sales office.</h2>
+    <div class="ways">
+      <div><b>Web link</b><p>Buyers open it on their phone from WhatsApp. Nothing to install. Lighter than the sales-office version, so it runs on any phone.</p></div>
+      <div><b>Sales office</b><p>Photoreal on a big screen, run from a powerful PC. Your team walks buyers through it, with live availability.</p></div>
+      <div><b>VR</b><p>Buyers stand inside the flat or on the plot, at true size, with a Meta Quest or Apple Vision Pro.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band ink" id="process">
+  <div class="wrap">
+    <h2>From drawings to a selling screen in four steps.</h2>
+    <ol class="steps">
+      <li><b>Send your drawings</b>Approved layout, plot schedule or floor plans, and any survey. PDFs are fine.</li>
+      <li><b>Agree what buyers see</b>Which towers, plots and flat types, and where: web, sales office or VR.</li>
+      <li><b>Review it in 3D</b>You approve the massing and the land first, then materials, light and furniture.</li>
+      <li><b>Go live</b>Your link, your sales-office build and your inventory screen. Enquiries reach WhatsApp, email or your CRM.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="media/tower-night.jpg" alt="" loading="lazy">
+  <div class="shade"></div>
+  <div class="cta-in">
+    <h2>Start your project.</h2>
+    <p>Send your layout or drawings. We reply with what we will build and the price.</p>
+    <div class="row" style="justify-content:center"><a class="btn big light" href="start.html#contact">Request a quote</a><a class="btn ghost big" href="https://wa.me/917090173357?text=Hi%20Aakivo%2C%20I%20would%20like%20a%20demo%20of%20the%20live%203D%20for%20my%20project." target="_blank" rel="noopener">WhatsApp us</a></div>
+  </div>
+</section>
+
+<footer class="foot">
+  <svg viewBox="0 2 190 44" aria-hidden="true"><use href="#lockup"/></svg>
+  <span>3D plots, towers, homes, interiors, land, live inventory and sales offices for real estate.</span>
+  <span><a href="mailto:hello@aakivo.co">hello@aakivo.co</a> · <a href="https://wa.me/917090173357" target="_blank" rel="noopener">+91 70901 73357</a></span>
+</footer>
+
+<dialog id="planDlg" aria-label="Floor plan"><img id="planImg" alt=""><p id="planCap"></p><form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="lockup" viewBox="0 2 190 44"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M8 42 L24 6 L40 42" stroke-width="3.2"/><path d="M15.1 26 H32.9 M12.4 32 H35.6 M9.8 38 H38.2" stroke-width="1.6"/></g><rect x="24.6" y="27.6" width="6.4" height="3" rx=".6" fill="var(--av)"/><g transform="translate(60,6) scale(.8)"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="30" r="12"/><path d="M24 18 V42"/><circle cx="48" cy="30" r="12"/><path d="M60 18 V42"/><path d="M72 6 V42 M86 18 L73.2 31 M77.6 27 L87 42"/><path d="M97 18 V42"/><path d="M106 18 L116.5 42 L127 18"/><circle cx="146" cy="30" r="12"/></g><circle cx="97" cy="9.5" r="2.4" fill="var(--av)"/></g></symbol>
+</svg>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="data.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
